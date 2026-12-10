@@ -6,11 +6,11 @@
     "scripts": {
         "test": "echo \"Error: no test specified\" && exit 1",
         "lint": "eslint .",
-        "update-translations": "./update-translation-po-files.sh"
+        "update-translations": "./messagingmenu.sh translate"
     },
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/ChrisLauinger77/messagingmenu.git"
+        "url": "git+https://github.com/ChrisLauinger77/gnome-shell-extension-messagingmenu.git"
     },
     "keywords": [
         "gnome-shell",
@@ -19,11 +19,11 @@
         "menu"
     ],
     "author": "Chris Lauinger",
-    "license": "GPL-3.0",
+    "license": "GPL-3.0-only",
     "bugs": {
-        "url": "https://github.com/ChrisLauinger77/messagingmenu/issues"
+        "url": "https://github.com/ChrisLauinger77/gnome-shell-extension-messagingmenu/issues"
     },
-    "homepage": "https://github.com/ChrisLauinger77/messagingmenu#readme",
+    "homepage": "https://github.com/ChrisLauinger77/gnome-shell-extension-messagingmenu#readme",
     "devDependencies": {
         "@eslint/js": "^10.0.0",
         "@microsoft/eslint-formatter-sarif": "3.1.0",
